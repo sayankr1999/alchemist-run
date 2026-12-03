@@ -1,0 +1,78 @@
+THE ALCHEMIST'S RUN — VERSION 3.1 QA REPORT
+==========================================
+Result: PASS
+Browser: Chromium (headless), automated Playwright harness
+Runtime: Canvas + supplied character atlas + animation metadata + Web Audio API
+JavaScript syntax check: PASS (node --check game.js and audio.js)
+Browser page errors: 0
+Browser console errors: 0
+
+CAMPAIGN CONTENT VERIFIED
+-------------------------
+- Four continuous realms, 6,200 world units each (24,800 total).
+- 96 authored coins, 24 potion flasks, 7 relic power-ups and 19 healing pickups.
+- 48 fixed platform sections and 12 moving platforms.
+- 12 spike fields and 12 timed hazard vents.
+- 24 roaming enemy instances, using slime, bat and ember variants.
+- Three Ancient Hearts, five healing-item types and a maximum eight-heart vitality cap.
+- Final Ancient Warden encounter and locked Sky Gate victory condition.
+
+AUTOMATED REGRESSION CHECKS
+---------------------------
+PASS  HTML structure, Canvas creation and character atlas loading
+PASS  Start-of-run health is 5/5 with no immediate damage
+PASS  Full route length and level-content counts
+PASS  Opening movement and initial safe area
+PASS  Pause/resume preserve player state
+PASS  Camera tracks player beyond the opening screen
+PASS  Jump arc and landing on ice platform
+PASS  Coin and potion pickup logic
+PASS  Skystep Boots grant double jump
+PASS  Second mid-air jump produces a second upward arc
+PASS  Aether Ward pickup, activation and hit absorption
+PASS  Nova shard pickup and ability consumption
+PASS  Storm Infusion activates and powers potion projectile
+PASS  Dash produces a forward burst
+PASS  Regular damage applies one hit and invulnerability grace period
+PASS  Small Heart, Golden Heart and Healing Draught restore the correct health amount
+PASS  Direct healing pickups are not consumed while health is full
+PASS  Mystic Herb stores regeneration while full and resumes after damage
+PASS  Mystic Herb restores one heart every 2.35 seconds while injured
+PASS  Ancient Hearts increase maximum health up to the eight-heart cap
+PASS  Vitality HUD displays max-health and regeneration status
+PASS  Eight-heart vitality HUD fits the mobile portrait viewport without overflow
+PASS  Healing and max-health sound cues run with unlocked Web Audio
+PASS  Healing pickups, max health and Herb regeneration persist through save/restore
+PASS  Legacy Version 3.0 save restores with five-heart default capacity
+PASS  Waystone checkpoint activates, heals and saves
+PASS  Save/restore restores checkpoint, coin count, potion count and relic state
+PASS  Ravine fall returns to the saved checkpoint and applies one hit
+PASS  Realm transitions and HUD state in all four realms
+PASS  Camera scrolls into the final region
+PASS  Ancient Warden encounter activates
+PASS  Potion projectile defeats the Warden
+PASS  Sky Gate can be completed after boss defeat
+PASS  Web Audio context unlocks after Start gesture
+PASS  Music and sound controls can be toggled independently
+PASS  Mobile touch controls appear at phone viewport size
+PASS  Simulated mobile touch input moves the player
+PASS  Fullscreen control is present
+PASS  HUD and progress bar remain visible at the far end of the world
+PASS  Mobile portrait shows a landscape-orientation helper
+PASS  Touch controls remain available in mobile landscape orientation
+
+TEST METHOD / LIMITATION
+-----------------------
+The automated harness loaded the actual project HTML, JavaScript, character
+atlas and animation metadata into Chromium. The sprite image was embedded as a
+data URL for this test run because this sandbox's browser policy blocked direct
+file:// and loopback HTTP navigation. The distributed project retains its normal
+relative asset paths and includes a Windows local-server launcher.
+
+The full campaign was verified by exercising the real level state at each realm,
+far-camera positions, healing caches, saved waystones, final boss and victory gate.
+A dedicated healing suite separately exercised all five pickup types, the max-health
+cap, regeneration timing, full-health collection rules and backward-compatible saves.
+A separate mobile viewport test verified the eight-heart HUD fits without overflow.
+This is an automated functional regression pass; human playtesting is still recommended
+for subjective difficulty balance and feel across a full uninterrupted run.
