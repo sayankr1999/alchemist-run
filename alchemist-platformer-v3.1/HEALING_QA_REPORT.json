@@ -1,0 +1,65 @@
+{
+  "audio_unlock_for_healing_sfx": "PASS",
+  "campaign_healing_placement": {
+    "count": 19,
+    "types": [
+      "ancientHeart",
+      "goldenHeart",
+      "healingPotion",
+      "mysticHerb",
+      "smallHeart"
+    ]
+  },
+  "small_heart": {
+    "hp": 5,
+    "expected": 5
+  },
+  "full_health_pickup_not_consumed": "PASS",
+  "golden_heart": {
+    "hp": 5,
+    "healed": 2
+  },
+  "healing_potion": {
+    "hp": 5,
+    "healed": 2
+  },
+  "mystic_herb": {
+    "hpBefore": 2,
+    "hpAfterOneTick": 3,
+    "remaining": 9.59
+  },
+  "stored_herb_resume": {
+    "afterDamage": 4,
+    "afterRegen": 5
+  },
+  "ancient_heart": {
+    "upgrades": [
+      {
+        "hp": 5,
+        "maxHp": 6
+      },
+      {
+        "hp": 7,
+        "maxHp": 7
+      },
+      {
+        "hp": 8,
+        "maxHp": 8
+      }
+    ],
+    "hardCap": 8
+  },
+  "save_restore_health_and_pickup": {
+    "hp": 5,
+    "maxHp": 6,
+    "collectedHeartRestoredAsCollected": true,
+    "regenRemaining": 17.64
+  },
+  "hud_regen_status": "PASS",
+  "legacy_save_compatibility": {
+    "hp": 3,
+    "maxHp": 5
+  },
+  "browser_errors": [],
+  "result": "PASS"
+}

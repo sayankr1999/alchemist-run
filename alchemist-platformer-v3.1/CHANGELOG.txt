@@ -1,0 +1,36 @@
+THE ALCHEMIST'S RUN — CHANGELOG
+
+VERSION 3.1 — VITALITY & RECOVERY UPDATE
+- Added 19 campaign healing pickups across all four realms.
+- Small Heart restores 1 health; Golden Heart and Healing Draught restore up to 2.
+- Mystic Herb grants 12 seconds of stored regeneration, restoring 1 heart every 2.35 seconds.
+  Its timer waits while health is full, so the effect is not wasted before taking damage.
+- Added three Ancient Hearts; each increases maximum health and current health by one.
+  Maximum vitality is capped at eight hearts.
+- Healing pickups that restore health remain available while the player is at full health.
+- Added distinct animated Canvas artwork, floating pickup labels, HUD vitality status,
+  green regeneration indicator and original healing / max-health sound effects.
+- Waystone save/restore now persists maximum health, regeneration progress and collected
+  healing items; previous Version 3.0 saves remain compatible.
+- Added automated Chromium checks for each healing item, full-health pickup behavior,
+  timed regeneration, max-heart upgrades, save/restore and legacy-save compatibility.
+
+
+VERSION 3.0 — EXPANDED ADVENTURE EDITION
+- Expanded the continuous campaign to 24,800 world units across four distinct realms.
+- Added Mosswood, Crystal Caverns, Ashen Highlands and Skybound Ruins art palettes,
+  parallax silhouettes, atmospheric particles and biome-specific decorations.
+- Added 96 coin placements, 24 potion flasks and seven relic power-ups.
+- Added Skystep double jump, Aether Ward shield, Arcane Nova, Storm infusion and dash.
+- Added slime, bat and ember enemy variants plus the Ancient Warden boss encounter.
+- Added 12 spike fields, 12 timed hazard vents, ravines and 48 fixed plus 12 moving platform sections with wood, ice, bounce, crumble and stone behaviors.
+- Added moving-platform carry behavior and bounce, ice and crumble platform effects.
+- Added five-heart vitality, healing waystones, potion refills and persistent saves.
+- Added procedural original soundtrack and synthesized sound effects through Web Audio.
+- Reworked UI, HUD, responsive mobile controls, fullscreen and pause interactions.
+- Added final gate lock until the Warden is defeated.
+- Fixed coin-count persistence during save/restore; expanded Chromium regression coverage for all realms, dash, Storm infusion, mobile touch and boss victory. Browser page/console errors: zero.
+
+VERSION 2.0 — STABILITY EDITION
+- Fixed inventory state collisions, starting damage, camera scrolling and respawn.
+- Improved player collision, pickups, pause and restart behavior.
